@@ -1,0 +1,62 @@
+/* Estilos do formulário de abertura de chamado */
+
+.formulario {
+  background-color: var(--superficie);
+  border: 1px solid var(--borda);
+  border-radius: var(--raio);
+  padding: 20px;
+}
+
+.formulario h2 {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+
+.formulario__campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.formulario__campo label {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.formulario__campo input,
+.formulario__campo textarea,
+.formulario__campo select {
+  font: inherit;
+  padding: 10px;
+  border: 1px solid var(--borda);
+  border-radius: 6px;
+  background-color: #fff;
+  color: var(--texto);
+}
+
+.formulario__campo textarea {
+  resize: vertical;
+}
+
+.formulario__erro {
+  color: var(--prioridade-alta);
+  font-size: 0.9rem;
+  margin-bottom: 12px;
+}
+
+.formulario__botao {
+  width: 100%;
+  font: inherit;
+  font-weight: 600;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: var(--destaque);
+  color: #fff;
+  cursor: pointer;
+}
+
+.formulario__botao:hover {
+  background-color: var(--destaque-escuro);
+}

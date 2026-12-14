@@ -1,0 +1,48 @@
+/* Estilos do cabeçalho */
+
+.cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background-color: var(--destaque);
+  color: #fff;
+  padding: 24px;
+  border-radius: var(--raio);
+  margin-bottom: 24px;
+}
+
+.cabecalho__titulo h1 {
+  font-size: 1.75rem;
+}
+
+.cabecalho__titulo p {
+  margin-top: 4px;
+  opacity: 0.85;
+}
+
+.cabecalho__resumo {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+}
+
+.cabecalho__resumo li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 92px;
+  padding: 8px 12px;
+  background-color: rgba(255, 255, 255, 0.14);
+  border-radius: var(--raio);
+}
+
+.cabecalho__resumo strong {
+  font-size: 1.5rem;
+}
+
+.cabecalho__resumo span {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}
